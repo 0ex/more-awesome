@@ -826,6 +826,7 @@ Graphics, Design, Movies, Books, etc.
 - [Typography](https://github.com/Jolg42/awesome-typography#readme) - TrueType & OpenType.
 - [Uncopyright](https://github.com/johnjago/awesome-uncopyright#readme) - Public domain works.
 - [VLC](https://github.com/mfkl/awesome-vlc#readme) - Cross-platform media player software and streaming server.
+- [Worldbuilding](https://github.com/grades2018/awesome-worldbuilding-lore-tools#readme) - Inventing fictional worlds, lore, maps, and languages for novels and games.
 
 **Music**
 
