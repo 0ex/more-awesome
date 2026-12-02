@@ -974,6 +974,7 @@ School, tutorials, etc.
 
 **Robotics**
 
+- [Embodied AI](https://github.com/fendouai/awesome-embodied-ai#readme) - AI systems that perceive and act through robots, including robot learning and simulation.
 - [FIRST Robotics Competition](https://github.com/andrewda/awesome-frc#readme) - International high school robotics championship.
 - [Robotic Tooling](https://github.com/protontypes/awesome-robotic-tooling#readme) - Free and open tools for professional robotic development.
 - [Robotics](https://github.com/Kiloreux/awesome-robotics#readme) - Robotics resources.
