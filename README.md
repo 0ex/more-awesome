@@ -55,7 +55,7 @@ The following lists serve as the basis for this list, as they are the best top-l
 - [coopermaa/awesome-awesome](https://github.com/coopermaa/awesome-awesome) - medium list from 2019.
 - [delightful](https://codeberg.org/teaserbot-labs/delightful) - focus on highlighting open source, data, science.
 - [cuuupid/awesome-lists](https://github.com/cuuupid/awesome-lists) - long list from 2018. Includes a bot, like this list.
-
+- [TPECKA180/awesome-indie-projects](https://github.com/TPECKA180/awesome-indie-projects) - Independent software discovery, covering free and open-source GitHub projects across multiple categories.
 
 You can also find lists by browsing the Github topics 
 [awesome](https://github.com/topics/awesome),
