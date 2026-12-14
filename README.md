@@ -182,6 +182,7 @@ and [resources](https://github.com/topics/resources).
     - [Apple](https://github.com/joeljfischer/awesome-apple#readme) - An opinionated, curated libraries, plugins, and resources for Apple platform development.
 - [Quick Look Plugins](https://github.com/sindresorhus/quick-look-plugins#readme) - For macOS.
 - [Touchbar](https://github.com/z11h/awesome-touchbar#readme) - Delightful macOS resources for your touchbar.
+- [Windows to Mac](https://github.com/open-lists/awesome-windows-to-mac#readme) - Window management, keyboard, clipboard and file manager tools for people who switched from Windows to macOS.
 
 ## Programming Languages
 
