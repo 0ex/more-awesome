@@ -1176,6 +1176,8 @@ non-english and regional lists
 	- [Brazil Datasets](https://github.com/juliohm/awesome-brazil-data#readme) - Brazilian datasets for anyone interested in studying the country.
 - China
 	- [Github](https://github.com/AntBranch/awesome-github#readme) - GitHub guides, articles, sites, tools, projects and resources.  收集这个列表，只是为了更好地使用GitHub,欢迎提交pr和issue。
+- Czechia and Slovakia
+	- [Czech and Slovak Projects](https://github.com/open-lists/awesome-czech-slovak#readme) - Software, websites and online services made in Czechia and Slovakia.
 - Georgia
 	- [Georgian Talks](https://github.com/getsadzeg/awesome-georgian-talks#readme) - This is mirror of previous -georgian-talks.
 	- [Georgia](https://github.com/Stichoza/awesome-georgia#readme) - Libraries and packages related to Gergia.
