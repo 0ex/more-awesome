@@ -468,6 +468,7 @@ and [resources](https://github.com/topics/resources).
 - [IAM](https://github.com/kdeldycke/awesome-iam#readme) - User accounts, authentication and authorization.
 - [Kong](https://github.com/posquit0/awesome-kong#readme) - API Gateway.
 - [Kubernetes](https://github.com/ramitsurana/awesome-kubernetes#readme) - Open-source platform that automates Linux container operations.
+- [Local Web Development](https://github.com/open-lists/awesome-local-dev#readme) - Local web stacks, per-project environments, HTTPS and mail testing.
 - [Luminus](https://github.com/luminus-framework/luminus-template#readme) - Clojure Server-side development library.
 - [Nest](https://github.com/nestjs/awesome-nestjs#readme) - Nest framework TypeScript.
 - [Nginx](https://github.com/fcambus/nginx-resources#readme) - Web server.
