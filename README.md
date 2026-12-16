@@ -999,6 +999,7 @@ School, tutorials, etc.
 
 - [Advertising](https://github.com/cenoura/awesome-ads#readme) - Advertising and programmatic media for websites.
 	- [Ad-Free](https://github.com/johnjago/awesome-ad-free#readme) - Ad-free alternatives.
+- [AI Startups](https://github.com/nowork-studio/awesome-ai-startups#readme) - Indie-built AI startups from bootstrapped, pre-seed, and angel-funded teams.
 - [Amazon Sellers](https://github.com/ScaleLeap/awesome-amazon-seller#readme) - Tools and resources for Amazon sellers.
 - [Billing](https://github.com/kdeldycke/awesome-billing#readme) - Payments, invoicing, pricing, accounting, marketplace, fraud, and business intelligence.
 - [Clean Tech](https://github.com/nglgzz/awesome-clean-tech#readme) - Fighting climate change with technology.
