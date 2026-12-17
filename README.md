@@ -69,6 +69,7 @@ and [resources](https://github.com/topics/resources).
 - [Awesome Indexed](https://awesome-indexed.mathew-davies.co.uk) - Search the Awesome dataset.
 - [Awesome Search](https://awesomelists.top) - Quick search for Awesome lists.
 - [Awesome Viewer](https://awesome.digitalbunker.dev) - A visualizer for all of the above Awesome lists.
+- [list-kit](https://github.com/open-lists/list-kit#readme) - Keeps a list as one JSON file per entry, checks pull requests in GitHub Actions and generates the README.
 - [StumbleUponAwesome](https://github.com/basharovV/StumbleUponAwesome#readme) - Discover random pages from the Awesome dataset using a browser extension.
 - [Track Awesome List](https://www.trackawesomelist.com) - View the latest updates of Awesome lists.
 - [getAwesomeness](https://github.com/panzhangwang/getAwesomeness) - broken
