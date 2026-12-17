@@ -546,6 +546,7 @@ and [resources](https://github.com/topics/resources).
 - [JAX](https://github.com/n2cholas/awesome-jax#readme) - Automatic differentiation and XLA compilation for high-performance machine learning research.
 - [Machine Learning On Source Code](https://github.com/src-d/awesome-machine-learning-on-source-code#readme) - Resources for doing Machine Learning with source code as input data.
 - [Machine Learning](https://github.com/josephmisiti/awesome-machine-learning#readme) - Machine Learning frameworks, libraries and software.
+- [MCP Servers](https://github.com/punkpeye/awesome-mcp-servers#readme) - Servers that give AI applications access to tools and data over the Model Context Protocol. [@open-lists](https://github.com/open-lists/awesome-mcp-servers#readme)
 - [ML Character](https://github.com/vincentbonnetcg-zz/awesome-ml-character#readme) - Digital characters with machine learning.
 - [ML for Cyber Security](https://github.com/jivoi/awesome-ml-for-cybersecurity#readme) - Datasets, papers, etc...
 - [ML Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials#readme) - Machine learning tutorials, articles, etc.
