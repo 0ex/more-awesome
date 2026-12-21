@@ -1030,6 +1030,7 @@ Communication, Protocols
 	- [Conversational AI](https://github.com/jyguyomarch/awesome-conversational-ai#readme) - Chatbots and digital assistants.
 	- [Chatbots](https://github.com/jstumpp/awesome-chatbots#readme) - Chatbot services and resources.
 - [Browser Automation](https://github.com/angrykoala/awesome-browser-automation#readme) - Web scrapers, headless browsers and testing.
+- [Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills#readme) - Agent Skills for extracting data from websites with AI coding agents.
 - [Captcha](https://github.com/ZYSzys/awesome-captcha#readme) - A type of challenge–response test used in computing to determine whether or not the user is human.
 - [Computer Networking](https://github.com/nyquist/awesome-networking#readme) - To design, implement and operate computer networks.
 - [GraphQL](https://github.com/chentsulin/awesome-graphql#readme) - Web query language.
